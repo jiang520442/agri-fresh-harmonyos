@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "助农果蔬直采平台主模块",
+  "main": "",
+  "author": "课程设计小组",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

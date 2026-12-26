@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/LoginPage",
+    "pages/Index",
+    "pages/ProductDetailPage",
+    "pages/CheckoutPage",
+    "pages/OrdersPage",
+    "pages/AgentChatPage",
+    "pages/NavigationPage",
+    "pages/AdminPage"
+  ]
+}

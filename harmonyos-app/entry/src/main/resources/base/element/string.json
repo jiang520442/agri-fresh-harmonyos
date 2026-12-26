@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "助农果蔬直采主模块" },
+    { "name": "EntryAbility_desc", "value": "助农果蔬直采应用入口" },
+    { "name": "EntryAbility_label", "value": "助农果蔬直采" }
+  ]
+}

@@ -1,0 +1,6 @@
+# 本地密钥与运行数据不随源码提交
+.env
+data/agri.db
+data/agri.db-wal
+data/agri.db-shm
+data/uploads/17*

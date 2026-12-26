@@ -1,0 +1,13 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#FFFFFF" },
+    { "name": "brand_green", "value": "#2E7D52" },
+    { "name": "brand_light", "value": "#EAF5EE" },
+    { "name": "text_primary", "value": "#22302A" },
+    { "name": "text_secondary", "value": "#708077" },
+    { "name": "page_bg", "value": "#F5F7F4" },
+    { "name": "card_bg", "value": "#FFFFFF" },
+    { "name": "price_red", "value": "#D94F3D" },
+    { "name": "line_gray", "value": "#E4EAE5" }
+  ]
+}

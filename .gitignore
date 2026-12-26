@@ -1,0 +1,21 @@
+# 构建产物与 IDE 缓存
+.hvigor/
+.idea/
+oh_modules/
+**/build/
+.preview/
+local.properties
+*.hap
+*.har
+*.hsp
+
+# 后端运行数据与密钥（图片源图保留在 server/assets/photos）
+server/data/
+.env
+.env.local
+
+# 日志与临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
